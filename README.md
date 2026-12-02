@@ -14,7 +14,7 @@
 | Membre (NOM, prénom) | Compte GitHub |
 |---|---|
 | RAJAONARISON ELIE ROMUALD | @elierajaonarison3 |
-| HAJATIANA IARMANE | @… |
+| HAJATIANA IARMANE | @Hajatiana-Iar |
 | … | @… |
 
 | | |
